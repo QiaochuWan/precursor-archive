@@ -229,13 +229,23 @@
    ]
   },
   {
-   "id": "recording-mushroom",
-   "title": "物种录音菇",
+   "id": "scorpius-fungi",
+   "title": "天蝎拟菌",
    "category": "lore",
-   "file": "content/lore/recording-mushroom.md",
-   "summary": "天蝎中心的真菌：录下周围的声音，受惊时放出来",
+   "file": "content/lore/scorpius-fungi.md",
+   "summary": "天蝎中心的类真菌生命：伞林、泰坦伞菌、录音菇、玛娜与火卫一的斯蒂克尼菌网",
    "aliases": [
-    "录音菇"
+    "拟菌",
+    "天蝎菌",
+    "伞林",
+    "泰坦伞菌",
+    "网桥菌",
+    "石衣",
+    "录音菇",
+    "物种录音菇",
+    "玛娜",
+    "斯蒂克尼菌网",
+    "雾孢拟菌"
    ]
   },
   {
